@@ -1,0 +1,216 @@
+project:
+  name: smartrec-ai
+  environment: development
+  random_seed: 42
+  log_level: INFO
+
+dataset:
+  name: movielens-25m
+  source_url: https://files.grouplens.org/datasets/movielens/ml-25m.zip
+  archive_name: ml-25m.zip
+  expected_files:
+    - ratings.csv
+    - movies.csv
+    - tags.csv
+  checksum_sha256: null
+  download_timeout_seconds: 120
+  minimum_interactions_per_user: 5
+  minimum_interactions_per_item: 5
+
+split:
+  strategy: temporal_user_last
+  validation_fraction: 0.10
+  test_fraction: 0.20
+  min_train_interactions: 1
+
+features:
+  text_representation: tfidf
+  max_text_features: 20000
+  text_min_df: 2
+  text_ngram_max: 2
+  include_tags: true
+  sentence_transformer_model: sentence-transformers/all-MiniLM-L6-v2
+  user_history_length: 50
+  enable_context: true
+
+retrieval:
+  candidate_k: 200
+  embedding_dimension: 64
+  ann_index: faiss
+  epochs: 3
+  negative_samples: 2
+  learning_rate: 0.03
+  regularization: 0.0001
+  history_weight: 0.35
+  content_weight: 0.25
+  positive_rating_threshold: 4.0
+
+ranking:
+  model: lightgbm
+  top_k: 10
+  feature_version: v1
+  epochs: 15
+  pairs_per_group: 50
+  learning_rate: 0.03
+  regularization: 0.001
+  retrieval_prior_weight: 0.35
+
+diversity:
+  enabled: true
+  mmr_lambda: 0.75
+  max_items_per_category: 3
+  candidate_pool: 50
+  novelty_weight: 0.05
+  long_tail_weight: 0.05
+  serendipity_weight: 0.05
+  max_text_features: 20000
+
+adaptive_reranking:
+  enabled: false
+  activity_reference: 10
+  session_reference: 5
+  sparse_user_lambda_delta: 0.15
+  short_session_lambda_delta: 0.10
+  base_long_tail_target: 0.25
+  long_tail_target_boost: 0.15
+  exposure_balance_weight: 0.20
+
+storage:
+  shared_state_backend: local
+  redis_url: redis://localhost:6379/0
+  redis_key_prefix: smartrec
+  raw_dir: data/raw
+  interim_dir: data/interim
+  processed_dir: data/processed
+  sample_dir: data/sample
+  model_dir: models
+  report_dir: reports
+  experiment_dir: experiments/runs
+  manifest_dir: data/manifests
+
+api:
+  host: 0.0.0.0
+  port: 8000
+  default_k: 10
+  max_k: 100
+  request_timeout_ms: 500
+  max_request_bytes: 1048576
+  cors_origins:
+    - http://localhost:8501
+  rate_limit_per_minute: 120
+  cache_ttl_seconds: 30
+  cache_max_entries: 10000
+  model_version: demo-mmr-exposure-v1
+  model_artifact: models/diversity/mmr_exposure_reranker.pkl
+  persist_events: true
+
+monitoring:
+  enabled: true
+  drift_window_days: 7
+  low_coverage_threshold: 0.05
+  high_popularity_concentration_threshold: 0.50
+  drift_psi_threshold: 0.20
+  drift_ks_pvalue_threshold: 0.05
+  minimum_window_events: 30
+  monitor_window_size: 2000
+  high_latency_p95_ms: 500.0
+  error_rate_threshold: 0.05
+  reference_sample_rows: 10000
+
+tracking:
+  backend: local
+  tracking_uri: mlruns
+  experiment_name: smartrec-ai
+  registry_path: models/registry.json
+
+security:
+  trusted_hosts:
+    - localhost
+    - 127.0.0.1
+    - testserver
+    - api
+  security_headers_enabled: true
+  hsts_enabled: false
+
+performance:
+  benchmark_warmup: 5
+  benchmark_iterations: 50
+  p95_latency_budget_ms: 500.0
+
+quality:
+  max_missing_fraction: 0.01
+  fail_on_duplicate_interactions: true
+  fail_on_invalid_timestamps: true
+  fail_on_orphan_interactions: true
+
+eda:
+  enabled: true
+  max_points_per_plot: 100000
+  figure_dpi: 140
+  output_subdir: eda
+
+evaluation:
+  k: 10
+  minimum_relevance_rating: 4.0
+  max_users: 1000
+  bootstrap_samples: 200
+
+multi_seed:
+  enabled: true
+  seeds: [42, 43, 44]
+  models: [popularity, matrix_factorization, bpr, als]
+  max_users: 300
+  bootstrap_samples: 200
+  output_subdir: multi_seed
+
+baselines:
+  factors: 32
+  iterations: 5
+  bpr_epochs: 5
+  neighbors: 20
+
+hybrid:
+  collaborative_weight: 0.50
+  content_weight: 0.25
+  popularity_weight: 0.15
+  trending_weight: 0.10
+  candidate_pool: 50
+  score_normalization: minmax
+  cold_start_exploration_weight: 0.20
+
+sequential:
+  max_history: 20
+  first_order_weight: 0.30
+  second_order_weight: 0.50
+  recency_weight: 0.10
+  popularity_weight: 0.10
+  transition_horizon: 3
+  recency_half_life_days: 30.0
+
+neural_cf:
+  embedding_dimension: 16
+  hidden_dimension: 32
+  epochs: 2
+  negative_samples: 1
+  learning_rate: 0.02
+  regularization: 0.0001
+  positive_rating_threshold: 4.0
+  max_training_examples: 5000
+
+neural_sequential:
+  embedding_dimension: 16
+  max_history: 20
+  epochs: 2
+  negative_samples: 1
+  learning_rate: 0.02
+  regularization: 0.0001
+  max_training_examples: 20000
+
+streaming:
+  backend: local
+  redis_url: redis://localhost:6379/0
+  stream_name: smartrec:interaction-events
+  max_events: 100000
+  consumer_batch_size: 100
+  max_retries: 3
+  generator_session_length: 5

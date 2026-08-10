@@ -1,0 +1,3 @@
+# Streamlit Community Cloud entrypoint dependencies.
+# The API has a separate, pinned runtime in requirements-demo.txt.
+-r requirements-dashboard.txt

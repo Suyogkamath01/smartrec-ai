@@ -1,0 +1,88 @@
+{
+  "known_user": 1,
+  "recommendations": [
+    {
+      "item_id": 1962,
+      "score": 5.0
+    },
+    {
+      "item_id": 593,
+      "score": 4.0
+    },
+    {
+      "item_id": 296,
+      "score": 3.0
+    },
+    {
+      "item_id": 50,
+      "score": 2.0
+    },
+    {
+      "item_id": 260,
+      "score": 1.0
+    }
+  ],
+  "explanation": {
+    "model": "mmr_exposure_reranker",
+    "user_id": 1,
+    "item_id": 1962,
+    "base_explanation": {
+      "model": "session_sequential",
+      "user_id": 1,
+      "item_id": 1962,
+      "reason": "Recommended because it commonly follows the user's most recent item.",
+      "last_item_id": 7820,
+      "recent_sequence": [
+        6016,
+        8873,
+        2692,
+        27721,
+        7323,
+        6954,
+        8014,
+        7939,
+        6370,
+        8973,
+        4703,
+        31956,
+        5147,
+        8786,
+        1260,
+        2351,
+        7940,
+        7209,
+        8685,
+        7820
+      ],
+      "first_order_probability": 0.5454545454545455,
+      "second_order_probability": 0.0,
+      "transition_count": 203583
+    },
+    "diversity_parameters": {
+      "mmr_lambda": 0.75,
+      "novelty_weight": 0.05,
+      "long_tail_weight": 0.05,
+      "serendipity_weight": 0.05,
+      "max_items_per_category": 3
+    },
+    "rerank_contributions": {
+      "relevance": 1.0,
+      "redundancy": 0.0,
+      "novelty": 0.6948823386832803,
+      "long_tail": 0.0,
+      "serendipity": 0.47053062915802,
+      "adaptive_long_tail_bonus": 0.0,
+      "effective_lambda": 0.75,
+      "long_tail_weight": 0.05,
+      "long_tail_target": 0.0,
+      "rerank_score": 0.808270648392065
+    },
+    "explainability": {
+      "method": "model_signal",
+      "shap": {
+        "available": false,
+        "reason": "tree_ranker_not_active"
+      }
+    }
+  }
+}

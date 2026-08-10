@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Data and generated artifacts
+data/raw/*
+data/interim/*
+data/processed/*
+data/sample/*
+!data/sample/
+!data/sample/movielens-25m/
+!data/sample/movielens-25m/*.csv
+!data/sample/movielens-25m/sample_manifest.json
+models/*
+!models/registry.example.json
+reports/generated/*
+experiments/runs/*
+mlruns/
+*.parquet
+*.feather
+*.pkl
+*.joblib
+*.faiss
+
+# Keep directory markers
+!.gitkeep
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
+
+# Local services
+*.log
+docker/.data/

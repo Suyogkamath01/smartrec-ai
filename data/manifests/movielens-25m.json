@@ -1,0 +1,26 @@
+{
+  "dataset": "movielens-25m",
+  "source_url": "https://files.grouplens.org/datasets/movielens/ml-25m.zip",
+  "archive_path": "data/raw/movielens-25m/ml-25m.zip",
+  "archive_sha256": "8b21cfb7eb1706b4ec0aac894368d90acf26ebdfb6aced3ebd4ad5bd1eb9c6aa",
+  "archive_size_bytes": 261978986,
+  "downloaded_at_utc": "2026-08-02T17:19:42.504271+00:00",
+  "extracted_root": "data/raw/movielens-25m/extracted",
+  "files": {
+    "ratings.csv": {
+      "relative_path": "data/raw/movielens-25m/extracted/ml-25m/ratings.csv",
+      "size_bytes": 678260987,
+      "sha256": "9c85525758597dca76e8d98cebb9c13e018c2317b09a0878b6d383179526e385"
+    },
+    "movies.csv": {
+      "relative_path": "data/raw/movielens-25m/extracted/ml-25m/movies.csv",
+      "size_bytes": 3038099,
+      "sha256": "c50dea6973e619f9bc1decd4afa3e35358b83a5fb663dac0ec82252a011d023d"
+    },
+    "tags.csv": {
+      "relative_path": "data/raw/movielens-25m/extracted/ml-25m/tags.csv",
+      "size_bytes": 38810332,
+      "sha256": "84793c391a8e2a8b93190b5e780f781563a184c413d02ff2104cc2f442e2830a"
+    }
+  }
+}

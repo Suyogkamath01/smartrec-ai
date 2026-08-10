@@ -1,0 +1,1472 @@
+{
+  "study": "multi_seed_baselines",
+  "config": "/Users/suyash/Desktop/smartrec-ai/configs/demo.yaml",
+  "dataset": "movielens-25m",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "models": [
+    "popularity",
+    "matrix_factorization",
+    "bpr",
+    "als"
+  ],
+  "max_users": 300,
+  "bootstrap_samples": 200,
+  "split_strategy": "temporal_user_last",
+  "runs": [
+    {
+      "seed": 42,
+      "model": "popularity",
+      "evaluated_users": 295,
+      "metrics": {
+        "precision": 0.04338983050847458,
+        "recall": 0.05635522134714737,
+        "map": 0.028301251008878127,
+        "mrr": 0.12145816518697874,
+        "ndcg": 0.06090045022414383,
+        "hit_rate": 0.28135593220338984,
+        "coverage": 0.008583021223470662,
+        "novelty": 8.172730679533169,
+        "long_tail_exposure": 0.0
+      },
+      "uncertainty": {
+        "ndcg_ci_low": 0.048946258452249834,
+        "ndcg_ci_high": 0.07304392942680862
+      },
+      "latency_ms": {
+        "p50": 5.266833000064253,
+        "p95": 8.214041999974597,
+        "mean": 6.015785186438688
+      },
+      "cohort_metrics": {
+        "medium": {
+          "precision": 0.03790849673202615,
+          "recall": 0.0860533257592081,
+          "map": 0.03278153854134246,
+          "mrr": 0.10853044921672371,
+          "ndcg": 0.06577452509102918,
+          "hit_rate": 0.2875816993464052
+        },
+        "active": {
+          "precision": 0.04929577464788732,
+          "recall": 0.02435655955105376,
+          "map": 0.023473898949251063,
+          "mrr": 0.13538732394366199,
+          "ndcg": 0.055648806177429344,
+          "hit_rate": 0.2746478873239437
+        }
+      },
+      "item_cohort_metrics": {
+        "popular": {
+          "precision": 0.043835616438356165,
+          "recall": 0.0621614562781857,
+          "ndcg": 0.06360692480434832,
+          "hit_rate": 0.2842465753424658
+        },
+        "long_tail": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "ndcg": 0.0,
+          "hit_rate": 0.0
+        }
+      },
+      "provenance": {
+        "random_seed": 42,
+        "train_rows": 69367,
+        "validation_or_test_rows": 20293,
+        "train_users": 753,
+        "test_users": 753,
+        "train_items": 6408,
+        "test_items": 5407,
+        "train_cutoff_timestamp": 1427623097,
+        "evaluation_cutoff_timestamp": 1428015328,
+        "popular_item_cutoff_interactions": 9.0,
+        "long_tail_item_cutoff_interactions": 3.0,
+        "dataset": "movielens-25m",
+        "dataset_path": "data/sample/movielens-25m",
+        "dataset_sha256": "b5487ba404f05d7b8519e141f5d6540c6d14a226a72b955c2c4becd97b5f4f75",
+        "config_path": "configs/demo.yaml",
+        "config_sha256": "c4a05fc96f02ba925d3f21873c70a50129b221f27e4d8448c1d609687037ec1f",
+        "git_commit": "02ce2b8d579452ab0bd3d583a6b6a12ab4e6161f"
+      }
+    },
+    {
+      "seed": 42,
+      "model": "matrix_factorization",
+      "evaluated_users": 295,
+      "metrics": {
+        "precision": 0.0616949152542373,
+        "recall": 0.0739516563388223,
+        "map": 0.03832875975248856,
+        "mrr": 0.1635700834005919,
+        "ndcg": 0.08238733890834031,
+        "hit_rate": 0.36610169491525424,
+        "coverage": 0.062265917602996254,
+        "novelty": 9.111564131551765,
+        "long_tail_exposure": 0.0
+      },
+      "uncertainty": {
+        "ndcg_ci_low": 0.06815720105102437,
+        "ndcg_ci_high": 0.09842821005739393
+      },
+      "latency_ms": {
+        "p50": 6.117625000001681,
+        "p95": 7.671253699948012,
+        "mean": 6.87509843050744
+      },
+      "cohort_metrics": {
+        "medium": {
+          "precision": 0.047058823529411764,
+          "recall": 0.09417876966896575,
+          "map": 0.03971150188470449,
+          "mrr": 0.13669986513123766,
+          "ndcg": 0.07881803953919926,
+          "hit_rate": 0.29411764705882354
+        },
+        "active": {
+          "precision": 0.07746478873239436,
+          "recall": 0.05215765394789309,
+          "map": 0.036838903793129145,
+          "mrr": 0.19252179745137493,
+          "ndcg": 0.08623313329903454,
+          "hit_rate": 0.44366197183098594
+        }
+      },
+      "item_cohort_metrics": {
+        "popular": {
+          "precision": 0.06232876712328767,
+          "recall": 0.08637910660102018,
+          "ndcg": 0.08758015984152792,
+          "hit_rate": 0.3698630136986301
+        },
+        "long_tail": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "ndcg": 0.0,
+          "hit_rate": 0.0
+        }
+      },
+      "provenance": {
+        "random_seed": 42,
+        "train_rows": 69367,
+        "validation_or_test_rows": 20293,
+        "train_users": 753,
+        "test_users": 753,
+        "train_items": 6408,
+        "test_items": 5407,
+        "train_cutoff_timestamp": 1427623097,
+        "evaluation_cutoff_timestamp": 1428015328,
+        "popular_item_cutoff_interactions": 9.0,
+        "long_tail_item_cutoff_interactions": 3.0,
+        "dataset": "movielens-25m",
+        "dataset_path": "data/sample/movielens-25m",
+        "dataset_sha256": "b5487ba404f05d7b8519e141f5d6540c6d14a226a72b955c2c4becd97b5f4f75",
+        "config_path": "configs/demo.yaml",
+        "config_sha256": "c4a05fc96f02ba925d3f21873c70a50129b221f27e4d8448c1d609687037ec1f",
+        "git_commit": "02ce2b8d579452ab0bd3d583a6b6a12ab4e6161f"
+      }
+    },
+    {
+      "seed": 42,
+      "model": "bpr",
+      "evaluated_users": 295,
+      "metrics": {
+        "precision": 0.0010169491525423731,
+        "recall": 0.0023728813559322033,
+        "map": 0.0013935969868173258,
+        "mrr": 0.004896421845574388,
+        "ndcg": 0.0024497536538816093,
+        "hit_rate": 0.010169491525423728,
+        "coverage": 0.28698501872659177,
+        "novelty": 14.154788172685455,
+        "long_tail_exposure": 0.5566101694915254
+      },
+      "uncertainty": {
+        "ndcg_ci_low": 0.0,
+        "ndcg_ci_high": 0.00631129505970589
+      },
+      "latency_ms": {
+        "p50": 6.19725000001381,
+        "p95": 9.380908599950999,
+        "mean": 6.944884586441808
+      },
+      "cohort_metrics": {
+        "medium": {
+          "precision": 0.0013071895424836603,
+          "recall": 0.003485838779956427,
+          "map": 0.002323892519970951,
+          "mrr": 0.007262164124909223,
+          "ndcg": 0.0037344844519324708,
+          "hit_rate": 0.013071895424836602
+        },
+        "active": {
+          "precision": 0.0007042253521126761,
+          "recall": 0.0011737089201877935,
+          "map": 0.00039123630672926443,
+          "mrr": 0.002347417840375587,
+          "ndcg": 0.0010655014559817376,
+          "hit_rate": 0.007042253521126761
+        }
+      },
+      "item_cohort_metrics": {
+        "popular": {
+          "precision": 0.0010273972602739727,
+          "recall": 0.0023972602739726024,
+          "ndcg": 0.0024749223558050504,
+          "hit_rate": 0.010273972602739725
+        },
+        "long_tail": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "ndcg": 0.0,
+          "hit_rate": 0.0
+        }
+      },
+      "provenance": {
+        "random_seed": 42,
+        "train_rows": 69367,
+        "validation_or_test_rows": 20293,
+        "train_users": 753,
+        "test_users": 753,
+        "train_items": 6408,
+        "test_items": 5407,
+        "train_cutoff_timestamp": 1427623097,
+        "evaluation_cutoff_timestamp": 1428015328,
+        "popular_item_cutoff_interactions": 9.0,
+        "long_tail_item_cutoff_interactions": 3.0,
+        "dataset": "movielens-25m",
+        "dataset_path": "data/sample/movielens-25m",
+        "dataset_sha256": "b5487ba404f05d7b8519e141f5d6540c6d14a226a72b955c2c4becd97b5f4f75",
+        "config_path": "configs/demo.yaml",
+        "config_sha256": "c4a05fc96f02ba925d3f21873c70a50129b221f27e4d8448c1d609687037ec1f",
+        "git_commit": "02ce2b8d579452ab0bd3d583a6b6a12ab4e6161f"
+      }
+    },
+    {
+      "seed": 42,
+      "model": "als",
+      "evaluated_users": 295,
+      "metrics": {
+        "precision": 0.030847457627118643,
+        "recall": 0.04030327805202865,
+        "map": 0.013713352101669293,
+        "mrr": 0.06529593758407318,
+        "ndcg": 0.036237583702821465,
+        "hit_rate": 0.24067796610169492,
+        "coverage": 0.12484394506866417,
+        "novelty": 9.944153376781163,
+        "long_tail_exposure": 0.0
+      },
+      "uncertainty": {
+        "ndcg_ci_low": 0.028374923205724045,
+        "ndcg_ci_high": 0.04509168676101115
+      },
+      "latency_ms": {
+        "p50": 6.231375000083972,
+        "p95": 9.601683099981528,
+        "mean": 7.095907372883044
+      },
+      "cohort_metrics": {
+        "medium": {
+          "precision": 0.028104575163398697,
+          "recall": 0.05710661887132476,
+          "map": 0.016315560174687157,
+          "mrr": 0.05730366220562299,
+          "ndcg": 0.03942870863552133,
+          "hit_rate": 0.2222222222222222
+        },
+        "active": {
+          "precision": 0.033802816901408454,
+          "recall": 0.022198269986167366,
+          "map": 0.010909564530037366,
+          "mrr": 0.07390733288620613,
+          "ndcg": 0.03279925895139131,
+          "hit_rate": 0.2605633802816901
+        }
+      },
+      "item_cohort_metrics": {
+        "popular": {
+          "precision": 0.03116438356164384,
+          "recall": 0.0454334910149178,
+          "ndcg": 0.0379361298008232,
+          "hit_rate": 0.24315068493150685
+        },
+        "long_tail": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "ndcg": 0.0,
+          "hit_rate": 0.0
+        }
+      },
+      "provenance": {
+        "random_seed": 42,
+        "train_rows": 69367,
+        "validation_or_test_rows": 20293,
+        "train_users": 753,
+        "test_users": 753,
+        "train_items": 6408,
+        "test_items": 5407,
+        "train_cutoff_timestamp": 1427623097,
+        "evaluation_cutoff_timestamp": 1428015328,
+        "popular_item_cutoff_interactions": 9.0,
+        "long_tail_item_cutoff_interactions": 3.0,
+        "dataset": "movielens-25m",
+        "dataset_path": "data/sample/movielens-25m",
+        "dataset_sha256": "b5487ba404f05d7b8519e141f5d6540c6d14a226a72b955c2c4becd97b5f4f75",
+        "config_path": "configs/demo.yaml",
+        "config_sha256": "c4a05fc96f02ba925d3f21873c70a50129b221f27e4d8448c1d609687037ec1f",
+        "git_commit": "02ce2b8d579452ab0bd3d583a6b6a12ab4e6161f"
+      }
+    },
+    {
+      "seed": 43,
+      "model": "popularity",
+      "evaluated_users": 295,
+      "metrics": {
+        "precision": 0.04338983050847458,
+        "recall": 0.05635522134714737,
+        "map": 0.028301251008878127,
+        "mrr": 0.12145816518697874,
+        "ndcg": 0.06090045022414383,
+        "hit_rate": 0.28135593220338984,
+        "coverage": 0.008583021223470662,
+        "novelty": 8.172730679533169,
+        "long_tail_exposure": 0.0
+      },
+      "uncertainty": {
+        "ndcg_ci_low": 0.046923258917037976,
+        "ndcg_ci_high": 0.07594566749985428
+      },
+      "latency_ms": {
+        "p50": 5.2909590000354,
+        "p95": 8.309537400009505,
+        "mean": 6.051888566097875
+      },
+      "cohort_metrics": {
+        "medium": {
+          "precision": 0.03790849673202615,
+          "recall": 0.0860533257592081,
+          "map": 0.03278153854134246,
+          "mrr": 0.10853044921672371,
+          "ndcg": 0.06577452509102918,
+          "hit_rate": 0.2875816993464052
+        },
+        "active": {
+          "precision": 0.04929577464788732,
+          "recall": 0.02435655955105376,
+          "map": 0.023473898949251063,
+          "mrr": 0.13538732394366199,
+          "ndcg": 0.055648806177429344,
+          "hit_rate": 0.2746478873239437
+        }
+      },
+      "item_cohort_metrics": {
+        "popular": {
+          "precision": 0.043835616438356165,
+          "recall": 0.0621614562781857,
+          "ndcg": 0.06360692480434832,
+          "hit_rate": 0.2842465753424658
+        },
+        "long_tail": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "ndcg": 0.0,
+          "hit_rate": 0.0
+        }
+      },
+      "provenance": {
+        "random_seed": 43,
+        "train_rows": 69367,
+        "validation_or_test_rows": 20293,
+        "train_users": 753,
+        "test_users": 753,
+        "train_items": 6408,
+        "test_items": 5407,
+        "train_cutoff_timestamp": 1427623097,
+        "evaluation_cutoff_timestamp": 1428015328,
+        "popular_item_cutoff_interactions": 9.0,
+        "long_tail_item_cutoff_interactions": 3.0,
+        "dataset": "movielens-25m",
+        "dataset_path": "data/sample/movielens-25m",
+        "dataset_sha256": "b5487ba404f05d7b8519e141f5d6540c6d14a226a72b955c2c4becd97b5f4f75",
+        "config_path": "configs/demo.yaml",
+        "config_sha256": "c4a05fc96f02ba925d3f21873c70a50129b221f27e4d8448c1d609687037ec1f",
+        "git_commit": "02ce2b8d579452ab0bd3d583a6b6a12ab4e6161f"
+      }
+    },
+    {
+      "seed": 43,
+      "model": "matrix_factorization",
+      "evaluated_users": 295,
+      "metrics": {
+        "precision": 0.059322033898305086,
+        "recall": 0.0727607090500859,
+        "map": 0.038166162227602905,
+        "mrr": 0.1606712402475114,
+        "ndcg": 0.08090698031543388,
+        "hit_rate": 0.3593220338983051,
+        "coverage": 0.06195380774032459,
+        "novelty": 9.107950737411167,
+        "long_tail_exposure": 0.0
+      },
+      "uncertainty": {
+        "ndcg_ci_low": 0.06520324494866163,
+        "ndcg_ci_high": 0.09870774744208086
+      },
+      "latency_ms": {
+        "p50": 6.160666000027959,
+        "p95": 7.634749900000771,
+        "mean": 6.921594867798515
+      },
+      "cohort_metrics": {
+        "medium": {
+          "precision": 0.049019607843137254,
+          "recall": 0.09665632116612509,
+          "map": 0.03961834733893557,
+          "mrr": 0.1332477435418612,
+          "ndcg": 0.07976686141178141,
+          "hit_rate": 0.30718954248366015
+        },
+        "active": {
+          "precision": 0.07042253521126761,
+          "recall": 0.04701402838984651,
+          "map": 0.03660148390342052,
+          "mrr": 0.1902190923317684,
+          "ndcg": 0.08213541828908759,
+          "hit_rate": 0.4154929577464789
+        }
+      },
+      "item_cohort_metrics": {
+        "popular": {
+          "precision": 0.059931506849315065,
+          "recall": 0.0846177582672451,
+          "ndcg": 0.08579222822298334,
+          "hit_rate": 0.363013698630137
+        },
+        "long_tail": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "ndcg": 0.0,
+          "hit_rate": 0.0
+        }
+      },
+      "provenance": {
+        "random_seed": 43,
+        "train_rows": 69367,
+        "validation_or_test_rows": 20293,
+        "train_users": 753,
+        "test_users": 753,
+        "train_items": 6408,
+        "test_items": 5407,
+        "train_cutoff_timestamp": 1427623097,
+        "evaluation_cutoff_timestamp": 1428015328,
+        "popular_item_cutoff_interactions": 9.0,
+        "long_tail_item_cutoff_interactions": 3.0,
+        "dataset": "movielens-25m",
+        "dataset_path": "data/sample/movielens-25m",
+        "dataset_sha256": "b5487ba404f05d7b8519e141f5d6540c6d14a226a72b955c2c4becd97b5f4f75",
+        "config_path": "configs/demo.yaml",
+        "config_sha256": "c4a05fc96f02ba925d3f21873c70a50129b221f27e4d8448c1d609687037ec1f",
+        "git_commit": "02ce2b8d579452ab0bd3d583a6b6a12ab4e6161f"
+      }
+    },
+    {
+      "seed": 43,
+      "model": "bpr",
+      "evaluated_users": 295,
+      "metrics": {
+        "precision": 0.0020338983050847462,
+        "recall": 0.001456119859100572,
+        "map": 0.00046600561128406164,
+        "mrr": 0.004452515469464622,
+        "ndcg": 0.0018512668492411647,
+        "hit_rate": 0.020338983050847456,
+        "coverage": 0.2857365792759051,
+        "novelty": 14.266853595941534,
+        "long_tail_exposure": 0.5813559322033899
+      },
+      "uncertainty": {
+        "ndcg_ci_low": 0.0005589515150495561,
+        "ndcg_ci_high": 0.003416982102867363
+      },
+      "latency_ms": {
+        "p50": 6.1542500000086875,
+        "p95": 7.918879599958475,
+        "mean": 6.913574155933636
+      },
+      "cohort_metrics": {
+        "medium": {
+          "precision": 0.0013071895424836603,
+          "recall": 0.0011388393741334918,
+          "map": 0.00031123560535325237,
+          "mrr": 0.003112356053532524,
+          "ndcg": 0.0011987568970483668,
+          "hit_rate": 0.013071895424836602
+        },
+        "active": {
+          "precision": 0.0028169014084507044,
+          "recall": 0.001797978409804539,
+          "map": 0.0006327648430264124,
+          "mrr": 0.005896490051419628,
+          "ndcg": 0.0025543233470263628,
+          "hit_rate": 0.028169014084507043
+        }
+      },
+      "item_cohort_metrics": {
+        "popular": {
+          "precision": 0.0010273972602739727,
+          "recall": 0.0008342114506498067,
+          "ndcg": 0.0009527334575957223,
+          "hit_rate": 0.010273972602739725
+        },
+        "long_tail": {
+          "precision": 0.001769911504424779,
+          "recall": 0.009530292716133424,
+          "ndcg": 0.0035361730689178967,
+          "hit_rate": 0.017699115044247787
+        }
+      },
+      "provenance": {
+        "random_seed": 43,
+        "train_rows": 69367,
+        "validation_or_test_rows": 20293,
+        "train_users": 753,
+        "test_users": 753,
+        "train_items": 6408,
+        "test_items": 5407,
+        "train_cutoff_timestamp": 1427623097,
+        "evaluation_cutoff_timestamp": 1428015328,
+        "popular_item_cutoff_interactions": 9.0,
+        "long_tail_item_cutoff_interactions": 3.0,
+        "dataset": "movielens-25m",
+        "dataset_path": "data/sample/movielens-25m",
+        "dataset_sha256": "b5487ba404f05d7b8519e141f5d6540c6d14a226a72b955c2c4becd97b5f4f75",
+        "config_path": "configs/demo.yaml",
+        "config_sha256": "c4a05fc96f02ba925d3f21873c70a50129b221f27e4d8448c1d609687037ec1f",
+        "git_commit": "02ce2b8d579452ab0bd3d583a6b6a12ab4e6161f"
+      }
+    },
+    {
+      "seed": 43,
+      "model": "als",
+      "evaluated_users": 295,
+      "metrics": {
+        "precision": 0.03728813559322034,
+        "recall": 0.049661129369390995,
+        "map": 0.02108142767464801,
+        "mrr": 0.0891431261770245,
+        "ndcg": 0.048396730117265856,
+        "hit_rate": 0.26101694915254237,
+        "coverage": 0.12359550561797752,
+        "novelty": 9.917443936510383,
+        "long_tail_exposure": 0.0
+      },
+      "uncertainty": {
+        "ndcg_ci_low": 0.03715597494506717,
+        "ndcg_ci_high": 0.059644235115869616
+      },
+      "latency_ms": {
+        "p50": 6.177458999900409,
+        "p95": 9.300200000006955,
+        "mean": 6.932823145762163
+      },
+      "cohort_metrics": {
+        "medium": {
+          "precision": 0.038562091503267976,
+          "recall": 0.07566656292146487,
+          "map": 0.02834470207836221,
+          "mrr": 0.0917548500881834,
+          "ndcg": 0.05903806344935115,
+          "hit_rate": 0.24836601307189543
+        },
+        "active": {
+          "precision": 0.03591549295774648,
+          "recall": 0.02164119040131139,
+          "map": 0.013255505253744691,
+          "mrr": 0.08632908562486027,
+          "ndcg": 0.03693106814677959,
+          "hit_rate": 0.2746478873239437
+        }
+      },
+      "item_cohort_metrics": {
+        "popular": {
+          "precision": 0.037328767123287664,
+          "recall": 0.05683422113905262,
+          "ndcg": 0.05076674208593353,
+          "hit_rate": 0.2602739726027397
+        },
+        "long_tail": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "ndcg": 0.0,
+          "hit_rate": 0.0
+        }
+      },
+      "provenance": {
+        "random_seed": 43,
+        "train_rows": 69367,
+        "validation_or_test_rows": 20293,
+        "train_users": 753,
+        "test_users": 753,
+        "train_items": 6408,
+        "test_items": 5407,
+        "train_cutoff_timestamp": 1427623097,
+        "evaluation_cutoff_timestamp": 1428015328,
+        "popular_item_cutoff_interactions": 9.0,
+        "long_tail_item_cutoff_interactions": 3.0,
+        "dataset": "movielens-25m",
+        "dataset_path": "data/sample/movielens-25m",
+        "dataset_sha256": "b5487ba404f05d7b8519e141f5d6540c6d14a226a72b955c2c4becd97b5f4f75",
+        "config_path": "configs/demo.yaml",
+        "config_sha256": "c4a05fc96f02ba925d3f21873c70a50129b221f27e4d8448c1d609687037ec1f",
+        "git_commit": "02ce2b8d579452ab0bd3d583a6b6a12ab4e6161f"
+      }
+    },
+    {
+      "seed": 44,
+      "model": "popularity",
+      "evaluated_users": 295,
+      "metrics": {
+        "precision": 0.04338983050847458,
+        "recall": 0.05635522134714737,
+        "map": 0.028301251008878127,
+        "mrr": 0.12145816518697874,
+        "ndcg": 0.06090045022414383,
+        "hit_rate": 0.28135593220338984,
+        "coverage": 0.008583021223470662,
+        "novelty": 8.172730679533169,
+        "long_tail_exposure": 0.0
+      },
+      "uncertainty": {
+        "ndcg_ci_low": 0.047190152119433136,
+        "ndcg_ci_high": 0.07266607714257788
+      },
+      "latency_ms": {
+        "p50": 5.328833000021405,
+        "p95": 7.637217100034388,
+        "mean": 6.142310871185577
+      },
+      "cohort_metrics": {
+        "medium": {
+          "precision": 0.03790849673202615,
+          "recall": 0.0860533257592081,
+          "map": 0.03278153854134246,
+          "mrr": 0.10853044921672371,
+          "ndcg": 0.06577452509102918,
+          "hit_rate": 0.2875816993464052
+        },
+        "active": {
+          "precision": 0.04929577464788732,
+          "recall": 0.02435655955105376,
+          "map": 0.023473898949251063,
+          "mrr": 0.13538732394366199,
+          "ndcg": 0.055648806177429344,
+          "hit_rate": 0.2746478873239437
+        }
+      },
+      "item_cohort_metrics": {
+        "popular": {
+          "precision": 0.043835616438356165,
+          "recall": 0.0621614562781857,
+          "ndcg": 0.06360692480434832,
+          "hit_rate": 0.2842465753424658
+        },
+        "long_tail": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "ndcg": 0.0,
+          "hit_rate": 0.0
+        }
+      },
+      "provenance": {
+        "random_seed": 44,
+        "train_rows": 69367,
+        "validation_or_test_rows": 20293,
+        "train_users": 753,
+        "test_users": 753,
+        "train_items": 6408,
+        "test_items": 5407,
+        "train_cutoff_timestamp": 1427623097,
+        "evaluation_cutoff_timestamp": 1428015328,
+        "popular_item_cutoff_interactions": 9.0,
+        "long_tail_item_cutoff_interactions": 3.0,
+        "dataset": "movielens-25m",
+        "dataset_path": "data/sample/movielens-25m",
+        "dataset_sha256": "b5487ba404f05d7b8519e141f5d6540c6d14a226a72b955c2c4becd97b5f4f75",
+        "config_path": "configs/demo.yaml",
+        "config_sha256": "c4a05fc96f02ba925d3f21873c70a50129b221f27e4d8448c1d609687037ec1f",
+        "git_commit": "02ce2b8d579452ab0bd3d583a6b6a12ab4e6161f"
+      }
+    },
+    {
+      "seed": 44,
+      "model": "matrix_factorization",
+      "evaluated_users": 295,
+      "metrics": {
+        "precision": 0.05830508474576271,
+        "recall": 0.07069292789022792,
+        "map": 0.03657535412156074,
+        "mrr": 0.16746031746031745,
+        "ndcg": 0.08003271717989276,
+        "hit_rate": 0.376271186440678,
+        "coverage": 0.06289013732833958,
+        "novelty": 9.121108136247612,
+        "long_tail_exposure": 0.0
+      },
+      "uncertainty": {
+        "ndcg_ci_low": 0.06559646056727392,
+        "ndcg_ci_high": 0.09581935973002464
+      },
+      "latency_ms": {
+        "p50": 6.181040999990728,
+        "p95": 8.58208739998646,
+        "mean": 6.948148311862188
+      },
+      "cohort_metrics": {
+        "medium": {
+          "precision": 0.046405228758169936,
+          "recall": 0.09275007853439225,
+          "map": 0.037007516998568975,
+          "mrr": 0.1384946571221081,
+          "ndcg": 0.07708072088227562,
+          "hit_rate": 0.32679738562091504
+        },
+        "active": {
+          "precision": 0.07112676056338028,
+          "recall": 0.046927124731374815,
+          "map": 0.036109713838587076,
+          "mrr": 0.19866979655712053,
+          "ndcg": 0.08321338924704363,
+          "hit_rate": 0.4295774647887324
+        }
+      },
+      "item_cohort_metrics": {
+        "popular": {
+          "precision": 0.0589041095890411,
+          "recall": 0.08277506664514171,
+          "ndcg": 0.08498584098729461,
+          "hit_rate": 0.3801369863013699
+        },
+        "long_tail": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "ndcg": 0.0,
+          "hit_rate": 0.0
+        }
+      },
+      "provenance": {
+        "random_seed": 44,
+        "train_rows": 69367,
+        "validation_or_test_rows": 20293,
+        "train_users": 753,
+        "test_users": 753,
+        "train_items": 6408,
+        "test_items": 5407,
+        "train_cutoff_timestamp": 1427623097,
+        "evaluation_cutoff_timestamp": 1428015328,
+        "popular_item_cutoff_interactions": 9.0,
+        "long_tail_item_cutoff_interactions": 3.0,
+        "dataset": "movielens-25m",
+        "dataset_path": "data/sample/movielens-25m",
+        "dataset_sha256": "b5487ba404f05d7b8519e141f5d6540c6d14a226a72b955c2c4becd97b5f4f75",
+        "config_path": "configs/demo.yaml",
+        "config_sha256": "c4a05fc96f02ba925d3f21873c70a50129b221f27e4d8448c1d609687037ec1f",
+        "git_commit": "02ce2b8d579452ab0bd3d583a6b6a12ab4e6161f"
+      }
+    },
+    {
+      "seed": 44,
+      "model": "bpr",
+      "evaluated_users": 295,
+      "metrics": {
+        "precision": 0.001694915254237288,
+        "recall": 0.0008604556954244734,
+        "map": 0.0006732580037664784,
+        "mrr": 0.006732580037664784,
+        "ndcg": 0.001998061084516447,
+        "hit_rate": 0.01694915254237288,
+        "coverage": 0.28636079900124844,
+        "novelty": 14.161762950225276,
+        "long_tail_exposure": 0.5620338983050848
+      },
+      "uncertainty": {
+        "ndcg_ci_low": 0.0006845412503239163,
+        "ndcg_ci_high": 0.004172039327728511
+      },
+      "latency_ms": {
+        "p50": 6.172915999968609,
+        "p95": 7.8670704999922245,
+        "mean": 6.955161433897648
+      },
+      "cohort_metrics": {
+        "medium": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "map": 0.0,
+          "mrr": 0.0,
+          "ndcg": 0.0,
+          "hit_rate": 0.0
+        },
+        "active": {
+          "precision": 0.0035211267605633804,
+          "recall": 0.0017875664095085891,
+          "map": 0.0013986697965571206,
+          "mrr": 0.013986697965571206,
+          "ndcg": 0.004150901548819379,
+          "hit_rate": 0.035211267605633804
+        }
+      },
+      "item_cohort_metrics": {
+        "popular": {
+          "precision": 0.0013698630136986301,
+          "recall": 0.0009686888454011742,
+          "ndcg": 0.0013499124431621255,
+          "hit_rate": 0.0136986301369863
+        },
+        "long_tail": {
+          "precision": 0.0008849557522123895,
+          "recall": 0.0029498525073746312,
+          "ndcg": 0.004152909079847402,
+          "hit_rate": 0.008849557522123894
+        }
+      },
+      "provenance": {
+        "random_seed": 44,
+        "train_rows": 69367,
+        "validation_or_test_rows": 20293,
+        "train_users": 753,
+        "test_users": 753,
+        "train_items": 6408,
+        "test_items": 5407,
+        "train_cutoff_timestamp": 1427623097,
+        "evaluation_cutoff_timestamp": 1428015328,
+        "popular_item_cutoff_interactions": 9.0,
+        "long_tail_item_cutoff_interactions": 3.0,
+        "dataset": "movielens-25m",
+        "dataset_path": "data/sample/movielens-25m",
+        "dataset_sha256": "b5487ba404f05d7b8519e141f5d6540c6d14a226a72b955c2c4becd97b5f4f75",
+        "config_path": "configs/demo.yaml",
+        "config_sha256": "c4a05fc96f02ba925d3f21873c70a50129b221f27e4d8448c1d609687037ec1f",
+        "git_commit": "02ce2b8d579452ab0bd3d583a6b6a12ab4e6161f"
+      }
+    },
+    {
+      "seed": 44,
+      "model": "als",
+      "evaluated_users": 295,
+      "metrics": {
+        "precision": 0.03762711864406779,
+        "recall": 0.050403342502501475,
+        "map": 0.021016313399182647,
+        "mrr": 0.09045870325531344,
+        "ndcg": 0.048419212334532724,
+        "hit_rate": 0.2745762711864407,
+        "coverage": 0.12468789013732834,
+        "novelty": 9.942452570811193,
+        "long_tail_exposure": 0.0
+      },
+      "uncertainty": {
+        "ndcg_ci_low": 0.039217407666475336,
+        "ndcg_ci_high": 0.060808342900760835
+      },
+      "latency_ms": {
+        "p50": 6.205916999988403,
+        "p95": 8.585204500047904,
+        "mean": 6.956381955931154
+      },
+      "cohort_metrics": {
+        "medium": {
+          "precision": 0.03333333333333334,
+          "recall": 0.06982052080091297,
+          "map": 0.023996638778968377,
+          "mrr": 0.07666770411868452,
+          "ndcg": 0.050855634733811335,
+          "hit_rate": 0.24183006535947713
+        },
+        "active": {
+          "precision": 0.04225352112676056,
+          "recall": 0.029482016589424325,
+          "map": 0.017805117743498022,
+          "mrr": 0.10531801922646992,
+          "ndcg": 0.04579405298883112,
+          "hit_rate": 0.30985915492957744
+        }
+      },
+      "item_cohort_metrics": {
+        "popular": {
+          "precision": 0.03801369863013699,
+          "recall": 0.05651840170985464,
+          "ndcg": 0.05043930457614315,
+          "hit_rate": 0.2773972602739726
+        },
+        "long_tail": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "ndcg": 0.0,
+          "hit_rate": 0.0
+        }
+      },
+      "provenance": {
+        "random_seed": 44,
+        "train_rows": 69367,
+        "validation_or_test_rows": 20293,
+        "train_users": 753,
+        "test_users": 753,
+        "train_items": 6408,
+        "test_items": 5407,
+        "train_cutoff_timestamp": 1427623097,
+        "evaluation_cutoff_timestamp": 1428015328,
+        "popular_item_cutoff_interactions": 9.0,
+        "long_tail_item_cutoff_interactions": 3.0,
+        "dataset": "movielens-25m",
+        "dataset_path": "data/sample/movielens-25m",
+        "dataset_sha256": "b5487ba404f05d7b8519e141f5d6540c6d14a226a72b955c2c4becd97b5f4f75",
+        "config_path": "configs/demo.yaml",
+        "config_sha256": "c4a05fc96f02ba925d3f21873c70a50129b221f27e4d8448c1d609687037ec1f",
+        "git_commit": "02ce2b8d579452ab0bd3d583a6b6a12ab4e6161f"
+      }
+    }
+  ],
+  "aggregate": {
+    "als": {
+      "precision": {
+        "n_seeds": 3,
+        "mean": 0.03525423728813559,
+        "std": 0.003820144972740557,
+        "ci_low": 0.025764471096997338,
+        "ci_high": 0.04474400347927385,
+        "min": 0.030847457627118643,
+        "max": 0.03762711864406779
+      },
+      "recall": {
+        "n_seeds": 3,
+        "mean": 0.04678924997464037,
+        "std": 0.005629262289094472,
+        "ci_low": 0.032805387232966804,
+        "ci_high": 0.06077311271631394,
+        "min": 0.04030327805202865,
+        "max": 0.050403342502501475
+      },
+      "map": {
+        "n_seeds": 3,
+        "mean": 0.018603697725166648,
+        "std": 0.004235288680262794,
+        "ci_low": 0.008082657394376556,
+        "ci_high": 0.02912473805595674,
+        "min": 0.013713352101669293,
+        "max": 0.02108142767464801
+      },
+      "mrr": {
+        "n_seeds": 3,
+        "mean": 0.08163258900547037,
+        "std": 0.014163238348287761,
+        "ci_low": 0.04644915450398028,
+        "ci_high": 0.11681602350696045,
+        "min": 0.06529593758407318,
+        "max": 0.09045870325531344
+      },
+      "ndcg": {
+        "n_seeds": 3,
+        "mean": 0.04435117538487335,
+        "std": 0.007026585504341312,
+        "ci_low": 0.02689616934870088,
+        "ci_high": 0.06180618142104581,
+        "min": 0.036237583702821465,
+        "max": 0.048419212334532724
+      },
+      "hit_rate": {
+        "n_seeds": 3,
+        "mean": 0.25875706214689265,
+        "std": 0.017061772735075136,
+        "ci_low": 0.21637326906637894,
+        "ci_high": 0.30114085522740636,
+        "min": 0.24067796610169492,
+        "max": 0.2745762711864407
+      },
+      "coverage": {
+        "n_seeds": 3,
+        "mean": 0.12437578027465668,
+        "std": 0.0006802276753340643,
+        "ci_low": 0.12268600105378306,
+        "ci_high": 0.12606555949553028,
+        "min": 0.12359550561797752,
+        "max": 0.12484394506866417
+      },
+      "novelty": {
+        "n_seeds": 3,
+        "mean": 9.934683294700912,
+        "std": 0.014953922172892417,
+        "ci_low": 9.897535692692651,
+        "ci_high": 9.971830896709173,
+        "min": 9.917443936510383,
+        "max": 9.944153376781163
+      },
+      "long_tail_exposure": {
+        "n_seeds": 3,
+        "mean": 0.0,
+        "std": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "latency_p95_ms": {
+        "n_seeds": 3,
+        "mean": 9.162362533345462,
+        "std": 0.5220694986709131,
+        "ci_low": 7.865470003542458,
+        "ci_high": 10.459255063148467,
+        "min": 8.585204500047904,
+        "max": 9.601683099981528
+      }
+    },
+    "bpr": {
+      "precision": {
+        "n_seeds": 3,
+        "mean": 0.0015819209039548024,
+        "std": 0.0005178051632718464,
+        "ci_low": 0.00029562157053217167,
+        "ci_high": 0.002868220237377433,
+        "min": 0.0010169491525423731,
+        "max": 0.0020338983050847462
+      },
+      "recall": {
+        "n_seeds": 3,
+        "mean": 0.0015631523034857495,
+        "std": 0.0007618725633292357,
+        "ci_low": -0.00032944406262829656,
+        "ci_high": 0.0034557486695997956,
+        "min": 0.0008604556954244734,
+        "max": 0.0023728813559322033
+      },
+      "map": {
+        "n_seeds": 3,
+        "mean": 0.0008442868672892886,
+        "std": 0.00048687225645886956,
+        "ci_low": -0.00036517086578516746,
+        "ci_high": 0.0020537446003637445,
+        "min": 0.00046600561128406164,
+        "max": 0.0013935969868173258
+      },
+      "mrr": {
+        "n_seeds": 3,
+        "mean": 0.005360505784234598,
+        "std": 0.0012088027280670024,
+        "ci_low": 0.002357673341376678,
+        "ci_high": 0.008363338227092518,
+        "min": 0.004452515469464622,
+        "max": 0.006732580037664784
+      },
+      "ndcg": {
+        "n_seeds": 3,
+        "mean": 0.002099693862546407,
+        "std": 0.00031191910811899257,
+        "ci_low": 0.001324843843052489,
+        "ci_high": 0.0028745438820403247,
+        "min": 0.0018512668492411647,
+        "max": 0.0024497536538816093
+      },
+      "hit_rate": {
+        "n_seeds": 3,
+        "mean": 0.015819209039548022,
+        "std": 0.005178051632718463,
+        "ci_low": 0.0029562157053217193,
+        "ci_high": 0.028682202373774324,
+        "min": 0.010169491525423728,
+        "max": 0.020338983050847456
+      },
+      "coverage": {
+        "n_seeds": 3,
+        "mean": 0.28636079900124844,
+        "std": 0.0006242197253433224,
+        "ci_low": 0.28481015124110465,
+        "ci_high": 0.28791144676139224,
+        "min": 0.2857365792759051,
+        "max": 0.28698501872659177
+      },
+      "novelty": {
+        "n_seeds": 3,
+        "mean": 14.194468239617422,
+        "std": 0.0627844864441767,
+        "ci_low": 14.038502929128565,
+        "ci_high": 14.350433550106278,
+        "min": 14.154788172685455,
+        "max": 14.266853595941534
+      },
+      "long_tail_exposure": {
+        "n_seeds": 3,
+        "mean": 0.5666666666666667,
+        "std": 0.013007117285049413,
+        "ci_low": 0.5343551960977159,
+        "ci_high": 0.5989781372356174,
+        "min": 0.5566101694915254,
+        "max": 0.5813559322033899
+      },
+      "latency_p95_ms": {
+        "n_seeds": 3,
+        "mean": 8.388952899967233,
+        "std": 0.8594493171546188,
+        "ci_low": 6.253962439885374,
+        "ci_high": 10.523943360049092,
+        "min": 7.8670704999922245,
+        "max": 9.380908599950999
+      }
+    },
+    "matrix_factorization": {
+      "precision": {
+        "n_seeds": 3,
+        "mean": 0.05977401129943503,
+        "std": 0.001739525911676918,
+        "ci_low": 0.05545278938167152,
+        "ci_high": 0.06409523321719854,
+        "min": 0.05830508474576271,
+        "max": 0.0616949152542373
+      },
+      "recall": {
+        "n_seeds": 3,
+        "mean": 0.07246843109304536,
+        "std": 0.0016489079957803618,
+        "ci_low": 0.06837231655752071,
+        "ci_high": 0.07656454562857001,
+        "min": 0.07069292789022792,
+        "max": 0.0739516563388223
+      },
+      "map": {
+        "n_seeds": 3,
+        "mean": 0.03769009203388407,
+        "std": 0.0009688085201178652,
+        "ci_low": 0.03528343825359426,
+        "ci_high": 0.040096745814173884,
+        "min": 0.03657535412156074,
+        "max": 0.03832875975248856
+      },
+      "mrr": {
+        "n_seeds": 3,
+        "mean": 0.16390054703614024,
+        "std": 0.00340658142588365,
+        "ci_low": 0.15543812964795445,
+        "ci_high": 0.17236296442432603,
+        "min": 0.1606712402475114,
+        "max": 0.16746031746031745
+      },
+      "ndcg": {
+        "n_seeds": 3,
+        "mean": 0.08110901213455564,
+        "std": 0.0011902409474440774,
+        "ci_low": 0.07815228971094036,
+        "ci_high": 0.08406573455817092,
+        "min": 0.08003271717989276,
+        "max": 0.08238733890834031
+      },
+      "hit_rate": {
+        "n_seeds": 3,
+        "mean": 0.3672316384180791,
+        "std": 0.008530886367537575,
+        "ci_low": 0.3460397418778222,
+        "ci_high": 0.388423534958336,
+        "min": 0.3593220338983051,
+        "max": 0.376271186440678
+      },
+      "coverage": {
+        "n_seeds": 3,
+        "mean": 0.0623699542238868,
+        "std": 0.0004767556902783865,
+        "ci_low": 0.0611856274343747,
+        "ci_high": 0.0635542810133989,
+        "min": 0.06195380774032459,
+        "max": 0.06289013732833958
+      },
+      "novelty": {
+        "n_seeds": 3,
+        "mean": 9.113541001736849,
+        "std": 0.006797815666213729,
+        "ci_low": 9.09665429148288,
+        "ci_high": 9.130427711990817,
+        "min": 9.107950737411167,
+        "max": 9.121108136247612
+      },
+      "long_tail_exposure": {
+        "n_seeds": 3,
+        "mean": 0.0,
+        "std": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "latency_p95_ms": {
+        "n_seeds": 3,
+        "mean": 7.962696999978415,
+        "std": 0.5367182525024111,
+        "ci_low": 6.62941494835244,
+        "ci_high": 9.295979051604391,
+        "min": 7.634749900000771,
+        "max": 8.58208739998646
+      }
+    },
+    "popularity": {
+      "precision": {
+        "n_seeds": 3,
+        "mean": 0.04338983050847458,
+        "std": 0.0,
+        "ci_low": 0.04338983050847458,
+        "ci_high": 0.04338983050847458,
+        "min": 0.04338983050847458,
+        "max": 0.04338983050847458
+      },
+      "recall": {
+        "n_seeds": 3,
+        "mean": 0.05635522134714737,
+        "std": 0.0,
+        "ci_low": 0.05635522134714737,
+        "ci_high": 0.05635522134714737,
+        "min": 0.05635522134714737,
+        "max": 0.05635522134714737
+      },
+      "map": {
+        "n_seeds": 3,
+        "mean": 0.02830125100887813,
+        "std": 4.2491873609703695e-18,
+        "ci_low": 0.02830125100887812,
+        "ci_high": 0.02830125100887814,
+        "min": 0.028301251008878127,
+        "max": 0.028301251008878127
+      },
+      "mrr": {
+        "n_seeds": 3,
+        "mean": 0.12145816518697876,
+        "std": 1.6996749443881478e-17,
+        "ci_low": 0.12145816518697872,
+        "ci_high": 0.1214581651869788,
+        "min": 0.12145816518697874,
+        "max": 0.12145816518697874
+      },
+      "ndcg": {
+        "n_seeds": 3,
+        "mean": 0.06090045022414383,
+        "std": 0.0,
+        "ci_low": 0.06090045022414383,
+        "ci_high": 0.06090045022414383,
+        "min": 0.06090045022414383,
+        "max": 0.06090045022414383
+      },
+      "hit_rate": {
+        "n_seeds": 3,
+        "mean": 0.28135593220338984,
+        "std": 0.0,
+        "ci_low": 0.28135593220338984,
+        "ci_high": 0.28135593220338984,
+        "min": 0.28135593220338984,
+        "max": 0.28135593220338984
+      },
+      "coverage": {
+        "n_seeds": 3,
+        "mean": 0.008583021223470662,
+        "std": 0.0,
+        "ci_low": 0.008583021223470662,
+        "ci_high": 0.008583021223470662,
+        "min": 0.008583021223470662,
+        "max": 0.008583021223470662
+      },
+      "novelty": {
+        "n_seeds": 3,
+        "mean": 8.172730679533169,
+        "std": 0.0,
+        "ci_low": 8.172730679533169,
+        "ci_high": 8.172730679533169,
+        "min": 8.172730679533169,
+        "max": 8.172730679533169
+      },
+      "long_tail_exposure": {
+        "n_seeds": 3,
+        "mean": 0.0,
+        "std": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "latency_p95_ms": {
+        "n_seeds": 3,
+        "mean": 8.053598833339496,
+        "std": 0.3637446270800189,
+        "ci_low": 7.150007087763461,
+        "ci_high": 8.957190578915531,
+        "min": 7.637217100034388,
+        "max": 8.309537400009505
+      }
+    }
+  },
+  "paired_comparisons": [
+    {
+      "seed": 42,
+      "comparison": "matrix_factorization - popularity",
+      "first_model": "matrix_factorization",
+      "second_model": "popularity",
+      "metric": "ndcg",
+      "paired_users": 295,
+      "mean_delta": 0.021486888684196476,
+      "ci_low": 0.008799583851031665,
+      "ci_high": 0.03754424602750434,
+      "two_sided_p_value": 0.009950248756218905
+    },
+    {
+      "seed": 43,
+      "comparison": "matrix_factorization - popularity",
+      "first_model": "matrix_factorization",
+      "second_model": "popularity",
+      "metric": "ndcg",
+      "paired_users": 295,
+      "mean_delta": 0.02000653009129004,
+      "ci_low": 0.002719958196486632,
+      "ci_high": 0.036575493204778875,
+      "two_sided_p_value": 0.029850746268656716
+    },
+    {
+      "seed": 44,
+      "comparison": "matrix_factorization - popularity",
+      "first_model": "matrix_factorization",
+      "second_model": "popularity",
+      "metric": "ndcg",
+      "paired_users": 295,
+      "mean_delta": 0.019132266955748933,
+      "ci_low": 0.004213238187861701,
+      "ci_high": 0.03760690312992947,
+      "two_sided_p_value": 0.009950248756218905
+    },
+    {
+      "seed": 42,
+      "comparison": "bpr - popularity",
+      "first_model": "bpr",
+      "second_model": "popularity",
+      "metric": "ndcg",
+      "paired_users": 295,
+      "mean_delta": -0.05845069657026222,
+      "ci_low": -0.07133017569673801,
+      "ci_high": -0.04727087778893221,
+      "two_sided_p_value": 0.009950248756218905
+    },
+    {
+      "seed": 43,
+      "comparison": "bpr - popularity",
+      "first_model": "bpr",
+      "second_model": "popularity",
+      "metric": "ndcg",
+      "paired_users": 295,
+      "mean_delta": -0.05904918337490266,
+      "ci_low": -0.07396589573944695,
+      "ci_high": -0.044916048135067235,
+      "two_sided_p_value": 0.009950248756218905
+    },
+    {
+      "seed": 44,
+      "comparison": "bpr - popularity",
+      "first_model": "bpr",
+      "second_model": "popularity",
+      "metric": "ndcg",
+      "paired_users": 295,
+      "mean_delta": -0.05890238913962739,
+      "ci_low": -0.07085727715085058,
+      "ci_high": -0.04615029531098253,
+      "two_sided_p_value": 0.009950248756218905
+    },
+    {
+      "seed": 42,
+      "comparison": "als - popularity",
+      "first_model": "als",
+      "second_model": "popularity",
+      "metric": "ndcg",
+      "paired_users": 295,
+      "mean_delta": -0.02466286652132238,
+      "ci_low": -0.03721109045497097,
+      "ci_high": -0.012423585660747805,
+      "two_sided_p_value": 0.009950248756218905
+    },
+    {
+      "seed": 43,
+      "comparison": "als - popularity",
+      "first_model": "als",
+      "second_model": "popularity",
+      "metric": "ndcg",
+      "paired_users": 295,
+      "mean_delta": -0.01250372010687798,
+      "ci_low": -0.026382078467198533,
+      "ci_high": 0.002552695494441506,
+      "two_sided_p_value": 0.09950248756218906
+    },
+    {
+      "seed": 44,
+      "comparison": "als - popularity",
+      "first_model": "als",
+      "second_model": "popularity",
+      "metric": "ndcg",
+      "paired_users": 295,
+      "mean_delta": -0.012481237889611111,
+      "ci_low": -0.023175640288304763,
+      "ci_high": 0.00131659074571811,
+      "two_sided_p_value": 0.07960199004975124
+    }
+  ],
+  "aggregate_paired_comparisons": [
+    {
+      "comparison": "als - popularity",
+      "metric": "ndcg",
+      "reference_model": "popularity",
+      "seed_level_deltas": [
+        -0.02466286652132238,
+        -0.01250372010687798,
+        -0.012481237889611111
+      ],
+      "aggregate": {
+        "n_seeds": 3,
+        "mean": -0.016549274839270493,
+        "std": 0.007026585504341317,
+        "ci_low": -0.03400428087544297,
+        "ci_high": 0.0009057311969019877,
+        "min": -0.02466286652132238,
+        "max": -0.012481237889611111
+      }
+    },
+    {
+      "comparison": "bpr - popularity",
+      "metric": "ndcg",
+      "reference_model": "popularity",
+      "seed_level_deltas": [
+        -0.05845069657026222,
+        -0.05904918337490266,
+        -0.05890238913962739
+      ],
+      "aggregate": {
+        "n_seeds": 3,
+        "mean": -0.05880075636159743,
+        "std": 0.00031191910811899186,
+        "ci_low": -0.05957560638109134,
+        "ci_high": -0.058025906342103514,
+        "min": -0.05904918337490266,
+        "max": -0.05845069657026222
+      }
+    },
+    {
+      "comparison": "matrix_factorization - popularity",
+      "metric": "ndcg",
+      "reference_model": "popularity",
+      "seed_level_deltas": [
+        0.021486888684196476,
+        0.02000653009129004,
+        0.019132266955748933
+      ],
+      "aggregate": {
+        "n_seeds": 3,
+        "mean": 0.020208561910411815,
+        "std": 0.001190240947444073,
+        "ci_low": 0.017251839486796552,
+        "ci_high": 0.023165284334027078,
+        "min": 0.019132266955748933,
+        "max": 0.021486888684196476
+      }
+    }
+  ]
+}

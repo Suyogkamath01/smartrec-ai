@@ -1,0 +1,97 @@
+{
+  "checks": {
+    "benchmark_budget_status": "passed",
+    "configuration": "valid",
+    "dataset_fingerprint": "5a4be5935ef697289beebefdd808bfbbe58919f7b09a435848e9d0b150fa320c",
+    "documentation": "validated by scripts/check_docs.py",
+    "pinned_runtime_requirements": {
+      "requirements-dashboard.txt": true,
+      "requirements-demo.txt": true
+    },
+    "python": "3.14.4",
+    "reports": [
+      {
+        "path": "/Users/suyash/Desktop/smartrec-ai/reports/baselines/baseline_comparison.json",
+        "size_bytes": 1458351,
+        "status": "valid",
+        "top_level_type": "list"
+      },
+      {
+        "path": "/Users/suyash/Desktop/smartrec-ai/reports/content/content_tfidf.json",
+        "size_bytes": 142320,
+        "status": "valid",
+        "top_level_type": "dict"
+      },
+      {
+        "path": "/Users/suyash/Desktop/smartrec-ai/reports/hybrid/hybrid_weighted.json",
+        "size_bytes": 152665,
+        "status": "valid",
+        "top_level_type": "dict"
+      },
+      {
+        "path": "/Users/suyash/Desktop/smartrec-ai/reports/retrieval/two_tower.json",
+        "size_bytes": 323420,
+        "status": "valid",
+        "top_level_type": "dict"
+      },
+      {
+        "path": "/Users/suyash/Desktop/smartrec-ai/reports/ranking/learning_to_rank.json",
+        "size_bytes": 150264,
+        "status": "valid",
+        "top_level_type": "dict"
+      },
+      {
+        "path": "/Users/suyash/Desktop/smartrec-ai/reports/sequential/session_sequential.json",
+        "size_bytes": 149203,
+        "status": "valid",
+        "top_level_type": "dict"
+      },
+      {
+        "path": "/Users/suyash/Desktop/smartrec-ai/reports/neural/neural_cf.json",
+        "size_bytes": 142519,
+        "status": "valid",
+        "top_level_type": "dict"
+      },
+      {
+        "path": "/Users/suyash/Desktop/smartrec-ai/reports/neural/sasrec.json",
+        "size_bytes": 140981,
+        "status": "valid",
+        "top_level_type": "dict"
+      },
+      {
+        "path": "/Users/suyash/Desktop/smartrec-ai/reports/diversity/diversity_tradeoff.json",
+        "size_bytes": 493586,
+        "status": "valid",
+        "top_level_type": "dict"
+      },
+      {
+        "path": "/Users/suyash/Desktop/smartrec-ai/reports/multi_seed/multi_seed_study.json",
+        "size_bytes": 46064,
+        "status": "valid",
+        "top_level_type": "dict"
+      },
+      {
+        "path": "/Users/suyash/Desktop/smartrec-ai/reports/monitoring/drift_report.json",
+        "size_bytes": 3991,
+        "status": "valid",
+        "top_level_type": "dict"
+      },
+      {
+        "path": "/Users/suyash/Desktop/smartrec-ai/reports/performance/api_benchmark.json",
+        "size_bytes": 597,
+        "status": "valid",
+        "top_level_type": "dict"
+      }
+    ],
+    "sample_files": {
+      "data/sample/movielens-25m/movies.csv": true,
+      "data/sample/movielens-25m/ratings.csv": true,
+      "data/sample/movielens-25m/tags.csv": true
+    },
+    "seed": 42
+  },
+  "config": "/Users/suyash/Desktop/smartrec-ai/configs/demo.yaml",
+  "generated_at_utc": "2026-08-10T10:15:39.388843+00:00",
+  "interpretation": "All expected demo evidence and pinned runtime files are present.",
+  "status": "passed"
+}

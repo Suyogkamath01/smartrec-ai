@@ -1,0 +1,58 @@
+{
+  "known_user": 1,
+  "recommendations": [
+    {
+      "item_id": 30812,
+      "score": 0.6086319088935852
+    },
+    {
+      "item_id": 72733,
+      "score": 0.5736966133117676
+    },
+    {
+      "item_id": 104913,
+      "score": 0.5696097016334534
+    },
+    {
+      "item_id": 5685,
+      "score": 0.5348262190818787
+    },
+    {
+      "item_id": 1970,
+      "score": 0.5205310583114624
+    }
+  ],
+  "explanation": {
+    "model": "two_tower_retrieval",
+    "user_id": 1,
+    "item_id": 30812,
+    "reason": "Retrieved because the user-tower and item-tower embeddings have high inner-product similarity.",
+    "retrieval_score": 0.60863196849823,
+    "user_history_size": 49,
+    "history_weight": 0.35,
+    "content_weight": 0.25,
+    "index_backend": "exact"
+  },
+  "similar_item": [
+    [
+      3433,
+      0.6025676727294922
+    ],
+    [
+      104913,
+      0.5737641453742981
+    ],
+    [
+      2401,
+      0.5370184183120728
+    ],
+    [
+      8227,
+      0.5338464379310608
+    ],
+    [
+      4249,
+      0.516666829586029
+    ]
+  ]
+}

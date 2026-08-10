@@ -1,0 +1,22 @@
+extends: base.yaml
+
+project:
+  environment: demo
+
+dataset:
+  demo_users: 1000
+  demo_max_interactions: 100000
+
+retrieval:
+  candidate_k: 50
+  embedding_dimension: 32
+  epochs: 3
+  negative_samples: 2
+
+sequential:
+  max_history: 20
+  transition_horizon: 3
+
+api:
+  port: 8000
+  default_k: 5

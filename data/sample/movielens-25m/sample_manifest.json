@@ -1,0 +1,21 @@
+{
+  "dataset": "movielens-25m",
+  "source": "derived deterministically from the downloaded archive",
+  "random_seed": 42,
+  "requested_users": 1000,
+  "requested_max_interactions": 100000,
+  "files": {
+    "ratings.csv": {
+      "rows": 100000,
+      "sha256": "5a4be5935ef697289beebefdd808bfbbe58919f7b09a435848e9d0b150fa320c"
+    },
+    "movies.csv": {
+      "rows": 8189,
+      "sha256": "e57688a9548093624c06dc28dd434efd31ab802ec50f2a6ac74bcc974547dea8"
+    },
+    "tags.csv": {
+      "rows": 2794,
+      "sha256": "f40cee51839b69e130ea859cfad73f733dac75168f9af08842746b94854633d5"
+    }
+  }
+}

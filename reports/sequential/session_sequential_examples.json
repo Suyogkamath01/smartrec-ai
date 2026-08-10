@@ -1,0 +1,106 @@
+{
+  "known_user": 1,
+  "recent_sequence": [
+    7209,
+    8685,
+    7820
+  ],
+  "recommendations": [
+    {
+      "item_id": 1962,
+      "score": 0.30920635049349654
+    },
+    {
+      "item_id": 296,
+      "score": 0.1633386930639733
+    },
+    {
+      "item_id": 593,
+      "score": 0.16035820039299695
+    },
+    {
+      "item_id": 318,
+      "score": 0.15539298704371524
+    },
+    {
+      "item_id": 50,
+      "score": 0.14436022823318823
+    }
+  ],
+  "session_recommendations": [
+    {
+      "item_id": 1962,
+      "score": 0.30920635049349654
+    },
+    {
+      "item_id": 296,
+      "score": 0.1633386930639733
+    },
+    {
+      "item_id": 593,
+      "score": 0.16035820039299695
+    },
+    {
+      "item_id": 318,
+      "score": 0.15539298704371524
+    },
+    {
+      "item_id": 50,
+      "score": 0.14436022823318823
+    }
+  ],
+  "cold_session_recommendations": [
+    {
+      "item_id": 296,
+      "score": 0.1633386930639733
+    },
+    {
+      "item_id": 593,
+      "score": 0.16035820039299695
+    },
+    {
+      "item_id": 318,
+      "score": 0.15539298704371524
+    },
+    {
+      "item_id": 50,
+      "score": 0.14436022823318823
+    },
+    {
+      "item_id": 356,
+      "score": 0.14313140398897276
+    }
+  ],
+  "explanation": {
+    "model": "session_sequential",
+    "user_id": 1,
+    "item_id": 1962,
+    "reason": "Recommended because it commonly follows the user's most recent item.",
+    "last_item_id": 7820,
+    "recent_sequence": [
+      6016,
+      8873,
+      2692,
+      27721,
+      7323,
+      6954,
+      8014,
+      7939,
+      6370,
+      8973,
+      4703,
+      31956,
+      5147,
+      8786,
+      1260,
+      2351,
+      7940,
+      7209,
+      8685,
+      7820
+    ],
+    "first_order_probability": 0.5454545454545455,
+    "second_order_probability": 0.0,
+    "transition_count": 203583
+  }
+}

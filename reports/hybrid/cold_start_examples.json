@@ -1,0 +1,95 @@
+{
+  "training_cutoff_timestamp": 1427623097,
+  "weights": {
+    "collaborative": 0.5,
+    "content": 0.25,
+    "popularity": 0.15,
+    "trending": 0.1
+  },
+  "known_user_explanation": {
+    "model": "hybrid_weighted",
+    "user_id": 1,
+    "item_id": 7153,
+    "primary_signal": "collaborative",
+    "reason": "Recommended because of users or items with similar interaction patterns.",
+    "signal_contributions": {
+      "collaborative": {
+        "raw_score": 0.9349458813667297,
+        "normalised_score": 0.9293679609706865,
+        "weighted_contribution": 0.46468398048534326
+      },
+      "content": {
+        "raw_score": 1.9229100942611694,
+        "normalised_score": 0.3485110444891236,
+        "weighted_contribution": 0.0871277611222809
+      },
+      "popularity": {
+        "raw_score": 109.0,
+        "normalised_score": 0.34285714285714286,
+        "weighted_contribution": 0.05142857142857143
+      },
+      "trending": {
+        "raw_score": 4.17977715546094,
+        "normalised_score": 0.9000632665633432,
+        "weighted_contribution": 0.09000632665633433
+      }
+    }
+  },
+  "new_user_recommendations": [
+    {
+      "item_id": 4993,
+      "score": 0.5237300540536537
+    },
+    {
+      "item_id": 7153,
+      "score": 0.48120539569711074
+    },
+    {
+      "item_id": 2571,
+      "score": 0.4613806266493853
+    },
+    {
+      "item_id": 260,
+      "score": 0.45784822256100327
+    },
+    {
+      "item_id": 79132,
+      "score": 0.42884268603858844
+    }
+  ],
+  "new_user_explanation": {
+    "model": "cold_start",
+    "user_id": 9999999,
+    "item_id": 4993,
+    "reason": "Recommended from onboarding preferences, metadata similarity, popularity, and controlled exploration.",
+    "preferred_genres": [
+      "sci-fi"
+    ],
+    "liked_item_ids": [
+      5952
+    ],
+    "exploration_weight": 0.2
+  },
+  "new_item_recommendations": [
+    {
+      "item_id": 296,
+      "score": 0.35373446941375736
+    },
+    {
+      "item_id": 150,
+      "score": 0.26144942892922296
+    },
+    {
+      "item_id": 260,
+      "score": 0.24288671928738792
+    },
+    {
+      "item_id": 671,
+      "score": 0.20424367268880209
+    },
+    {
+      "item_id": 7915,
+      "score": 0.19994465112686158
+    }
+  ]
+}
