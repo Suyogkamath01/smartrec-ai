@@ -1,0 +1,76 @@
+{
+  "dataset": "movielens-25m",
+  "generated_at_utc": "2026-08-02T17:20:11.205031+00:00",
+  "status": "passed",
+  "tables": {
+    "ratings": {
+      "rows": 25000095,
+      "columns": [
+        "userId",
+        "movieId",
+        "rating",
+        "timestamp"
+      ],
+      "missing_by_column": {
+        "userId": 0,
+        "movieId": 0,
+        "rating": 0,
+        "timestamp": 0
+      },
+      "duplicate_rows": 0,
+      "invalid_timestamp_rows": 0
+    },
+    "movies": {
+      "rows": 62423,
+      "columns": [
+        "movieId",
+        "title",
+        "genres"
+      ],
+      "missing_by_column": {
+        "movieId": 0,
+        "title": 0,
+        "genres": 0
+      },
+      "duplicate_rows": 0,
+      "invalid_timestamp_rows": 0
+    },
+    "tags": {
+      "rows": 1093360,
+      "columns": [
+        "userId",
+        "movieId",
+        "tag",
+        "timestamp"
+      ],
+      "missing_by_column": {
+        "userId": 0,
+        "movieId": 0,
+        "tag": 16,
+        "timestamp": 0
+      },
+      "duplicate_rows": 0,
+      "invalid_timestamp_rows": 0
+    }
+  },
+  "summary": {
+    "users": 162541,
+    "items": 59047,
+    "interactions": 25000095,
+    "sparsity": 0.9973951609474271,
+    "mean_interactions_per_user": 153.80793153727367,
+    "median_interactions_per_user": 71.0,
+    "p95_interactions_per_user": 554.0,
+    "mean_interactions_per_item": 423.3931444442563,
+    "median_interactions_per_item": 6.0,
+    "p95_interactions_per_item": 1503.3999999999942,
+    "rating_mean": 3.5338544845581055,
+    "rating_std": 1.0607439279556274,
+    "min_timestamp_utc": "1995-01-09T11:46:49+00:00",
+    "max_timestamp_utc": "2019-11-21T09:15:03+00:00"
+  },
+  "errors": [],
+  "warnings": [
+    "ratings: extreme user-item sparsity detected (99.7395%)"
+  ]
+}
