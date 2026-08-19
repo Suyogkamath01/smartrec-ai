@@ -1,0 +1,97 @@
+{
+  "known_user": 1,
+  "recommendations": [
+    {
+      "item_id": 30812,
+      "score": 0.9982410669326782
+    },
+    {
+      "item_id": 72733,
+      "score": 0.9437462091445923
+    },
+    {
+      "item_id": 5685,
+      "score": 0.7731603980064392
+    },
+    {
+      "item_id": 6870,
+      "score": 0.7273215651512146
+    },
+    {
+      "item_id": 531,
+      "score": 0.7151411771774292
+    },
+    {
+      "item_id": 2137,
+      "score": 0.6889662146568298
+    },
+    {
+      "item_id": 1091,
+      "score": 0.6876880526542664
+    },
+    {
+      "item_id": 40629,
+      "score": 0.6815250515937805
+    },
+    {
+      "item_id": 1287,
+      "score": 0.6801360249519348
+    },
+    {
+      "item_id": 6810,
+      "score": 0.6649957895278931
+    }
+  ],
+  "explanation": {
+    "model": "ltr_pairwise_linear",
+    "user_id": 1,
+    "item_id": 30812,
+    "rank_score": 0.5,
+    "requested_backend": "lightgbm",
+    "actual_backend": "pairwise_linear",
+    "retrieval_prior_weight": 0.35,
+    "top_features": [
+      [
+        "category_novelty",
+        0.27438783645629883
+      ],
+      [
+        "item_recency_days",
+        0.15078552067279816
+      ],
+      [
+        "genre_affinity",
+        0.12871070206165314
+      ],
+      [
+        "retrieval_rank",
+        0.12669259309768677
+      ],
+      [
+        "long_tail_prior",
+        0.12546902894973755
+      ]
+    ]
+  },
+  "feature_importances": {
+    "retrieval_score": 0.037813276052474976,
+    "retrieval_rank": 0.12669259309768677,
+    "semantic_score": 0.023569973185658455,
+    "log_item_popularity": 0.0902659147977829,
+    "item_mean_rating": 0.04189927503466606,
+    "item_recency_days": 0.15078552067279816,
+    "log_user_activity": 0.0,
+    "user_mean_rating": 0.0,
+    "genre_affinity": 0.12871070206165314,
+    "context_genre_match": 0.0,
+    "category_candidate_frequency": 0.0004058759950567037,
+    "category_novelty": 0.27438783645629883,
+    "long_tail_prior": 0.12546902894973755,
+    "metadata_completeness": 0.0,
+    "context_hour_sin": 0.0,
+    "context_hour_cos": 0.0,
+    "context_weekday_sin": 0.0,
+    "context_weekday_cos": 0.0,
+    "session_length": 0.0
+  }
+}
