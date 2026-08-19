@@ -1,0 +1,20 @@
+extends: base.yaml
+
+project:
+  environment: production
+
+storage:
+  shared_state_backend: redis
+  redis_url: redis://redis:6379/0
+  redis_key_prefix: smartrec-prod
+
+streaming:
+  backend: redis
+  redis_url: redis://redis:6379/0
+
+security:
+  require_api_key: true
+  verify_model_checksum: true
+  hsts_enabled: true
+
+# Supply SMARTREC_API_KEY and promote a registered model artifact before use.
