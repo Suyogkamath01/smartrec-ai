@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "models": {
+    "mmr_exposure_reranker": [
+      {
+        "name": "mmr_exposure_reranker",
+        "version": "smartrec-mmr-exposure-v1",
+        "artifact": "models/diversity/mmr_exposure_reranker.pkl",
+        "artifact_sha256": "506280d4d9da15346539e550f9463ce87892306c4a4ff6d0fd83fd13c6345d1c",
+        "stage": "production"
+      }
+    ]
+  }
+}
