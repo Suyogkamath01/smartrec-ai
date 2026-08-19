@@ -1,0 +1,1 @@
+"""SmartRec AI application layer."""
