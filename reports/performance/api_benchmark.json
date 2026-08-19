@@ -1,0 +1,20 @@
+{
+  "benchmark": "local_fastapi_recommendations",
+  "budget_status": "passed",
+  "config": "/Users/suyash/Desktop/smartrec-ai/configs/demo.yaml",
+  "elapsed_seconds": 4.448039666999648,
+  "iterations": 50,
+  "latency_ms": {
+    "max": 112.22674999999072,
+    "mean": 88.42885170000045,
+    "p50": 88.54666649995124,
+    "p95": 91.69897500009938
+  },
+  "model_version": "demo-mmr-exposure-v1",
+  "p95_budget_ms": 500.0,
+  "peak_traced_memory_mb": 3.610846519470215,
+  "python": "3.14.4",
+  "successful_requests": 50,
+  "throughput_requests_per_second": 11.240906948504502,
+  "warmup_requests": 5
+}
