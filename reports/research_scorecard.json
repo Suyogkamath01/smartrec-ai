@@ -1,0 +1,131 @@
+{
+  "evidence": [
+    {
+      "detail": "Evidence is present and readable.",
+      "key": "baseline_comparison",
+      "label": "Baseline comparison",
+      "path": "reports/baselines/baseline_comparison.json",
+      "status": "passed"
+    },
+    {
+      "detail": "Evidence is present and readable.",
+      "key": "statistical_comparison",
+      "label": "Paired statistical comparison",
+      "path": "reports/baselines/baseline_statistical_comparison.json",
+      "status": "passed"
+    },
+    {
+      "detail": "Evidence is present and readable.",
+      "key": "diversity_tradeoff",
+      "label": "Diversity/relevance trade-off",
+      "path": "reports/diversity/diversity_tradeoff.json",
+      "status": "passed"
+    },
+    {
+      "detail": "Evidence is present and readable.",
+      "key": "multi_seed",
+      "label": "Multi-seed stability study",
+      "path": "reports/multi_seed/multi_seed_study.json",
+      "status": "passed"
+    },
+    {
+      "detail": "Evidence is present and readable.",
+      "key": "api_benchmark",
+      "label": "Serving benchmark",
+      "path": "reports/performance/api_benchmark.json",
+      "status": "passed"
+    },
+    {
+      "detail": "Evidence is present and readable.",
+      "key": "reproducibility_audit",
+      "label": "Reproducibility audit",
+      "path": "reports/reproducibility_audit.json",
+      "status": "passed"
+    },
+    {
+      "detail": "Evidence is present and readable.",
+      "key": "evaluation_policy",
+      "label": "Evaluation policy",
+      "path": "docs/evaluation.md",
+      "status": "passed"
+    },
+    {
+      "detail": "Evidence is present and readable.",
+      "key": "research_report",
+      "label": "Research report",
+      "path": "docs/research_report.md",
+      "status": "passed"
+    },
+    {
+      "detail": "Evidence is present and readable.",
+      "key": "experiments",
+      "label": "Experiment lineage",
+      "path": "docs/experiments.md",
+      "status": "passed"
+    },
+    {
+      "detail": "Evidence is present and readable.",
+      "key": "reproducibility",
+      "label": "Reproducibility guide",
+      "path": "docs/reproducibility.md",
+      "status": "passed"
+    },
+    {
+      "detail": "Evidence is present and readable.",
+      "key": "responsible_ai",
+      "label": "Responsible-AI policy",
+      "path": "docs/responsible_ai.md",
+      "status": "passed"
+    }
+  ],
+  "evidence_coverage": {
+    "fraction": 1.0,
+    "passed": 11,
+    "total": 11
+  },
+  "generated_at_utc": "2026-08-10T14:46:06.756942+00:00",
+  "limitations": [
+    "Offline MovieLens evidence does not establish online user impact or an A/B-test win.",
+    "The hosted Render deployment is single-instance while local state is enabled.",
+    "MovieLens does not contain protected demographic attributes, so exposure metrics are not demographic fairness claims."
+  ],
+  "next_experiments": [
+    "Evaluate on a second event-rich benchmark or an approved first-party interaction sample.",
+    "Run an online interleaving or A/B experiment after privacy and consent review.",
+    "Move shared state and event streaming to managed Redis/PostgreSQL before adding replicas."
+  ],
+  "observed_results": {
+    "baseline": {
+      "best_model": "user_user_cf",
+      "best_ndcg": 0.08349881446805849,
+      "evaluated_users": 741,
+      "models": 9
+    },
+    "diversity_tradeoff": {
+      "base_diversity": null,
+      "base_ndcg": 0.058315606096794835,
+      "lambda_points": 3,
+      "reranked_diversity": null,
+      "reranked_ndcg": 0.05335293824420143
+    },
+    "multi_seed": {
+      "models": 4,
+      "seeds": 3,
+      "split_strategy": "temporal_user_last"
+    },
+    "serving": {
+      "budget_status": "passed",
+      "iterations": 50,
+      "p95_ms": 91.69897500009938,
+      "throughput_rps": 11.240906948504502
+    }
+  },
+  "schema_version": 1,
+  "scope": {
+    "dataset": "MovieLens 25M bounded deterministic sample",
+    "evaluation_protocol": "chronological user-last temporal split",
+    "interpretation": "Evidence is valid for the bounded experiment scope, not a full-scale claim.",
+    "relevance_threshold": 4.0
+  },
+  "status": "passed"
+}
