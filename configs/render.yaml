@@ -1,0 +1,32 @@
+extends: base.yaml
+
+project:
+  environment: production
+  log_level: INFO
+
+storage:
+  # Render's first deployment is a single API instance. Move these adapters
+  # to managed Redis/Postgres before adding replicas.
+  shared_state_backend: local
+
+streaming:
+  backend: local
+
+api:
+  cors_origins:
+    - https://smartrec-ai-bvwmbcmiv5rpfqvxyjpxxq.streamlit.app
+  model_version: smartrec-mmr-exposure-v1
+  model_artifact: models/diversity/mmr_exposure_reranker.pkl
+  persist_events: true
+
+security:
+  require_api_key: true
+  verify_model_checksum: true
+  hsts_enabled: true
+  trusted_hosts:
+    - smartrec-ai-api.onrender.com
+    - localhost
+    - testserver
+
+tracking:
+  registry_path: models/render_registry.json
