@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: smartrec-ai-api
+    runtime: docker
+    branch: agent/update-smartrec-readme
+    dockerfilePath: ./docker/api.Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    envVars:
+      - key: SMARTREC_CONFIG
+        value: configs/render.yaml
+      - key: SMARTREC_PROJECT_ROOT
+        value: /app
+      - key: SMARTREC_API_KEY
+        sync: false
