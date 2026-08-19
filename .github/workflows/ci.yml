@@ -1,0 +1,69 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    name: Quality / Python ${{ matrix.python-version }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+      - name: Install project and development dependencies
+        run: python -m pip install -e ".[demo,data,dashboard,dev]"
+      - name: Lint
+        run: ruff check src app dashboards tests scripts
+      - name: Format check
+        run: black --check src app dashboards tests scripts
+      - name: Type check
+        run: mypy src app
+      - name: Tests and coverage gate
+        run: pytest --cov=src/smartrec_ai --cov=app --cov-report=term-missing --cov-fail-under=75
+      - name: Compose validation
+        run: docker compose config --quiet
+      - name: Documentation validation
+        run: python scripts/check_docs.py
+
+  security:
+    name: Security scanning
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install security tooling
+        run: python -m pip install -e ".[demo,security]"
+      - name: Upgrade vulnerable build tooling
+        run: python -m pip install --upgrade "setuptools>=83.0.0"
+      - name: Bandit static scan
+        run: bandit -q -r src app scripts
+      - name: Dependency vulnerability scan
+        run: |
+          pip-audit --local --timeout 30
+          pip-audit -r requirements-demo.txt --no-deps --disable-pip --timeout 30
+          pip-audit -r requirements-dashboard.txt --no-deps --disable-pip --timeout 30
+
+  container:
+    name: Container build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build API image
+        run: docker build --file docker/api.Dockerfile --tag smartrec-ai-api:ci .
+      - name: Build dashboard image
+        run: docker build --file docker/dashboard.Dockerfile --tag smartrec-ai-dashboard:ci .
