@@ -1,0 +1,87 @@
+{
+  "reference_model": "user_user_cf",
+  "comparison_metric": "ndcg",
+  "method": "paired_user bootstrap difference; two-sided percentile p-value",
+  "comparisons": [
+    {
+      "first_model": "user_user_cf",
+      "second_model": "random",
+      "metric": "ndcg",
+      "paired_users": 741,
+      "mean_delta": 0.0828563441551815,
+      "ci_low": 0.07315030620144121,
+      "ci_high": 0.0932406146571418,
+      "two_sided_p_value": 0.0009995002498750624
+    },
+    {
+      "first_model": "user_user_cf",
+      "second_model": "popularity",
+      "metric": "ndcg",
+      "paired_users": 741,
+      "mean_delta": 0.022720801935667514,
+      "ci_low": 0.013566188230071228,
+      "ci_high": 0.03250371353738128,
+      "two_sided_p_value": 0.0009995002498750624
+    },
+    {
+      "first_model": "user_user_cf",
+      "second_model": "trending",
+      "metric": "ndcg",
+      "paired_users": 741,
+      "mean_delta": 0.039649210352750805,
+      "ci_low": 0.029765110361107905,
+      "ci_high": 0.04977190240259266,
+      "two_sided_p_value": 0.0009995002498750624
+    },
+    {
+      "first_model": "user_user_cf",
+      "second_model": "category_popularity",
+      "metric": "ndcg",
+      "paired_users": 741,
+      "mean_delta": 0.021018500637176387,
+      "ci_low": 0.012376963091230351,
+      "ci_high": 0.03028765352046029,
+      "two_sided_p_value": 0.0009995002498750624
+    },
+    {
+      "first_model": "user_user_cf",
+      "second_model": "item_item_cf",
+      "metric": "ndcg",
+      "paired_users": 741,
+      "mean_delta": 0.005835671694414317,
+      "ci_low": -0.0028030351087150905,
+      "ci_high": 0.015009316563400397,
+      "two_sided_p_value": 0.16691654172913542
+    },
+    {
+      "first_model": "user_user_cf",
+      "second_model": "matrix_factorization",
+      "metric": "ndcg",
+      "paired_users": 741,
+      "mean_delta": 0.00045038072605324157,
+      "ci_low": -0.007261631935541835,
+      "ci_high": 0.008849611841193133,
+      "two_sided_p_value": 0.895552223888056
+    },
+    {
+      "first_model": "user_user_cf",
+      "second_model": "bpr",
+      "metric": "ndcg",
+      "paired_users": 741,
+      "mean_delta": 0.08116432595918478,
+      "ci_low": 0.0712850141002419,
+      "ci_high": 0.09163465984377714,
+      "two_sided_p_value": 0.0009995002498750624
+    },
+    {
+      "first_model": "user_user_cf",
+      "second_model": "als",
+      "metric": "ndcg",
+      "paired_users": 741,
+      "mean_delta": 0.04223589522536009,
+      "ci_low": 0.032727866050607284,
+      "ci_high": 0.05241816798599421,
+      "two_sided_p_value": 0.0009995002498750624
+    }
+  ]
+}
