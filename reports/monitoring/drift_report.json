@@ -1,0 +1,136 @@
+{
+  "alerts": [
+    {
+      "code": "feature_distribution_shift",
+      "feature": "day_of_week",
+      "ks_pvalue": 2.0797118428209397e-67,
+      "message": "Numeric feature distribution exceeded PSI or KS threshold.",
+      "psi": 0.050458860448856356,
+      "severity": "warning"
+    },
+    {
+      "code": "feature_distribution_shift",
+      "feature": "hour",
+      "ks_pvalue": 1.928624424908384e-73,
+      "message": "Numeric feature distribution exceeded PSI or KS threshold.",
+      "psi": 0.05097422429863413,
+      "severity": "warning"
+    },
+    {
+      "code": "feature_distribution_shift",
+      "feature": "item_activity",
+      "ks_pvalue": 0.0,
+      "message": "Numeric feature distribution exceeded PSI or KS threshold.",
+      "psi": 1.6092768255778696,
+      "severity": "warning"
+    },
+    {
+      "code": "feature_distribution_shift",
+      "feature": "rating",
+      "ks_pvalue": 1.008792e-317,
+      "message": "Numeric feature distribution exceeded PSI or KS threshold.",
+      "psi": 0.020269447518580803,
+      "severity": "warning"
+    },
+    {
+      "code": "feature_distribution_shift",
+      "feature": "user_activity",
+      "ks_pvalue": 1.0076220744365565e-182,
+      "message": "Numeric feature distribution exceeded PSI or KS threshold.",
+      "psi": 0.13217763148082007,
+      "severity": "warning"
+    }
+  ],
+  "current_interactions": 30000,
+  "current_rows": 30000,
+  "dataset": "movielens-25m",
+  "dataset_path": "data/sample/movielens-25m/ratings.csv",
+  "dataset_sha256": "5a4be5935ef697289beebefdd808bfbbe58919f7b09a435848e9d0b150fa320c",
+  "features": [
+    {
+      "current_missing_rate": 0.0,
+      "current_rows": 30000,
+      "drift_detected": true,
+      "feature": "day_of_week",
+      "kind": "numeric",
+      "ks_pvalue": 2.0797118428209397e-67,
+      "ks_statistic": 0.06056666666666666,
+      "psi": 0.050458860448856356,
+      "reference_missing_rate": 0.0,
+      "reference_rows": 70000,
+      "status": "drift"
+    },
+    {
+      "current_missing_rate": 0.0,
+      "current_rows": 30000,
+      "drift_detected": false,
+      "feature": "event_type",
+      "kind": "categorical",
+      "ks_pvalue": null,
+      "ks_statistic": null,
+      "psi": 0.0,
+      "reference_missing_rate": 0.0,
+      "reference_rows": 70000,
+      "status": "stable"
+    },
+    {
+      "current_missing_rate": 0.0,
+      "current_rows": 30000,
+      "drift_detected": true,
+      "feature": "hour",
+      "kind": "numeric",
+      "ks_pvalue": 1.928624424908384e-73,
+      "ks_statistic": 0.06323333333333331,
+      "psi": 0.05097422429863413,
+      "reference_missing_rate": 0.0,
+      "reference_rows": 70000,
+      "status": "drift"
+    },
+    {
+      "current_missing_rate": 0.0,
+      "current_rows": 30000,
+      "drift_detected": true,
+      "feature": "item_activity",
+      "kind": "numeric",
+      "ks_pvalue": 0.0,
+      "ks_statistic": 0.28979523809523816,
+      "psi": 1.6092768255778696,
+      "reference_missing_rate": 0.0,
+      "reference_rows": 70000,
+      "status": "drift"
+    },
+    {
+      "current_missing_rate": 0.0,
+      "current_rows": 30000,
+      "drift_detected": true,
+      "feature": "rating",
+      "kind": "numeric",
+      "ks_pvalue": 1.008792e-317,
+      "ks_statistic": 0.13162857142857143,
+      "psi": 0.020269447518580803,
+      "reference_missing_rate": 0.0,
+      "reference_rows": 70000,
+      "status": "drift"
+    },
+    {
+      "current_missing_rate": 0.0,
+      "current_rows": 30000,
+      "drift_detected": true,
+      "feature": "user_activity",
+      "kind": "numeric",
+      "ks_pvalue": 1.0076220744365565e-182,
+      "ks_statistic": 0.09985238095238091,
+      "psi": 0.13217763148082007,
+      "reference_missing_rate": 0.0,
+      "reference_rows": 70000,
+      "status": "drift"
+    }
+  ],
+  "ks_pvalue_threshold": 0.05,
+  "minimum_rows": 30,
+  "psi_threshold": 0.2,
+  "reference_interactions": 70000,
+  "reference_rows": 70000,
+  "status": "drift_detected",
+  "time_split_cutoff_unix": 1155082321
+}
